@@ -6,7 +6,7 @@ The Hardware design is mainly comprised of 3 elements:
 * The **Node**: this is the brain of the system, which runs speedtests, geo-location, a blockchain node and WiFi hotspot. 
 * The **Power Electronics**: this includes a 15W photovoltaic panel (PV), a charge controller to properly charge the battery and all DC/DC converters needed to regulate the power to the Node.
 
-> > [System Diagram](https://drive.google.com/file/d/1ACGRkv9_YpUvIm0GnSjkkKe34PFUtAyD/view?usp=sharing).
+> [System Diagram](https://drive.google.com/file/d/1ACGRkv9_YpUvIm0GnSjkkKe34PFUtAyD/view?usp=sharing).
 
 The enclosure of the GIGA Node was entirely custom designed and built to be adjustable, portable and transportable in a standard size carry-on for easy travel! 
 
