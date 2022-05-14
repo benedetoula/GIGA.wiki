@@ -2,6 +2,8 @@ When designing the GIGA Node we were really focused on making sure every part of
 
 The Hardware design is mainly comprised of 3 elements: 
 
+![System Diagram](https://drive.google.com/file/d/1ACGRkv9_YpUvIm0GnSjkkKe34PFUtAyD/view?usp=sharing)
+
 * The **Light Indicator**: this is a custom LED matrix that showcases the level of connectivity available.  
 * The **Node**: this is the brain of the system, which runs speedtests, geo-location, a blockchain node and WiFi hotspot. 
 * The **Power Electronics**: this includes a 15W photovoltaic panel (PV), a charge controller to properly charge the battery and all DC/DC converters needed to regulate the power to the Node.
